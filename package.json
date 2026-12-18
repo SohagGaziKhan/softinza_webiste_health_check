@@ -1,0 +1,10 @@
+{
+  "name": "softinza-website-health-checker",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "softinza-website-health-checker-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js",
+    "postinstall-browser": "npx playwright install chromium",
+    "db:check": "node scripts/db-check.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "openai": "^4.0.0",
+    "mongodb": "^6.9.0",
+    "ua-parser-js": "^1.0.39",
+    "pdf-lib": "^1.17.1"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.48.0",
+    "nodemailer": "^6.9.14",
+    "axe-core": "^4.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

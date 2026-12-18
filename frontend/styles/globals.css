@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-hover: #F8FAFC;
+  --border: #E2E8F0;
+  --text-primary: #111827;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --accent-blue: #2563EB;
+  --accent-black: #111827;
+  --accent-green: #36D399;
+  --accent-amber: #EAB308;
+  --accent-orange: #F59E0B;
+  --accent-red: #DC2626;
+
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-data: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+::selection { background: var(--accent-blue); color: #fff; }
+
+@media (max-width: 760px) {
+  body { overflow-x: hidden; }
+}
+:focus-visible { outline: 2px solid var(--accent-blue); outline-offset: 2px; }

@@ -1,0 +1,8 @@
+node_modules
+frontend/.next
+backend/data/scans
+backend/data/screenshots
+.env
+.env.local
+.git
+.DS_Store
